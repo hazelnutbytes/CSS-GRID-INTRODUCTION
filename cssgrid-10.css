@@ -1,0 +1,5 @@
+@supports (display:grid){
+    body{
+        background:#f0f8ff;
+    }
+}

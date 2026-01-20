@@ -1,0 +1,12 @@
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+}
+.span{
+    grid-column:1 / 3;
+}
+.box{
+    background:#d9ecff;
+    border:1px solid black;
+    padding:20px;
+}

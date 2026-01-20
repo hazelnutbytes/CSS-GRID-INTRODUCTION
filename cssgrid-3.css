@@ -1,0 +1,13 @@
+.fixed{
+    display:grid;
+    grid-template-columns:200px 200px 200px;
+}
+.flex{
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+}
+.box{
+    background:#e6ccff;
+    border:1px solid black;
+    padding:20px;
+}
